@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17110e" />
+  <meta name="description" content="HOLDER COFFEE — кофе, который делает прогулку по Алматы особенной." />
+  <title>HOLDER COFFEE — coffee to go</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="HOLDER COFFEE — на главную"><span class="brand-mark">H</span><span class="brand-name">HOLDER<small>coffee</small></span></a>
+    <nav class="desktop-nav"><a href="#menu">Меню</a><a href="#story">О нас</a><a href="#space">Атмосфера</a><a href="#visit">Контакты</a></nav>
+    <div class="top-actions"><a class="ig-link" href="https://www.instagram.com/holder_coffee/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a><button class="cart-trigger" id="cartOpen">Корзина <b id="cartCount">0</b></button><button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню">☰</button></div>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><i></i> COFFEE • ALMATY</div>
+        <h1>Кофе, который<br>держит <em>момент.</em></h1>
+        <p class="hero-lead">Забери свой любимый вкус и отправляйся навстречу городу. HOLDER — маленькая пауза в большом ритме.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#menu">Смотреть меню <span>↗</span></a><a class="btn btn-quiet" href="#story">Наша история <span>↓</span></a></div>
+        <div class="hero-facts"><div><strong>COFFEE</strong><span>каждый день</span></div><div><strong>HOLDER</strong><span>take your moment</span></div></div>
+      </div>
+      <div class="hero-stage reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="stage-caption">YOUR DAILY<br>COFFEE RITUAL</div>
+        <div class="cup-hint"><span class="drag-icon">↔</span> ПОТЯНИ, ЧТОБЫ ВРАЩАТЬ</div>
+        <div class="cup-shadow"></div>
+        <div class="cup-scene" id="cupScene" aria-label="Интерактивный стакан HOLDER COFFEE. Перетаскивайте, чтобы вращать.">
+          <div class="cup-3d" id="cup3d">
+            <div class="cup-lid"><div class="lid-top"></div><div class="lid-rim"></div></div>
+            <div class="cup-body"><div class="cup-seam"></div><div class="cup-logo"><span>HOLDER</span><i></i><small>coffee</small></div><div class="cup-gloss"></div></div>
+            <div class="cup-bottom"></div>
+          </div>
+        </div>
+        <div class="stage-note">360° <span>INTERACTIVE CUP</span></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="ticker" aria-label="HOLDER COFFEE"><div class="ticker-track"><span>GOOD COFFEE</span><b>✳</b><span>GOOD MOOD</span><b>✳</b><span>HOLDER COFFEE</span><b>✳</b><span>TAKE YOUR MOMENT</span><b>✳</b><span>GOOD COFFEE</span><b>✳</b><span>GOOD MOOD</span><b>✳</b></div></section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading reveal"><div><div class="eyebrow"><i></i> MADE FOR YOUR DAY</div><h2>Выбирай свой<br><em>ритуал.</em></h2></div><p>От первого эспрессо до долгих разговоров за чаем. Найди напиток под своё настроение.</p></div>
+      <div class="menu-toolbar reveal"><div class="filters" id="filters"><button class="filter active" data-filter="all">Всё меню</button><button class="filter" data-filter="coffee">Кофе</button><button class="filter" data-filter="tea">Чай</button><button class="filter" data-filter="other">Другое</button></div><span class="menu-count">HOLDER MENU <b>·</b> 2026</span></div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card feature-card reveal" data-category="coffee"><div class="drink-visual visual-latte"><span class="visual-tag">CLASSIC</span><div class="mini-cup"><div class="mini-coffee"></div></div><span class="visual-word">LATTE</span></div><div class="card-info"><div><small>КОФЕ · МОЛОКО</small><h3>Латте</h3><p>Нежный баланс эспрессо и молока.</p></div><div class="card-buy"><strong>700 / 800 ₸</strong><button class="add-btn" data-name="Латте" data-price="700" aria-label="Добавить латте">+</button></div></div></article>
+        <article class="menu-card reveal" data-category="coffee"><div class="drink-visual visual-capp"><span class="visual-tag">CLASSIC</span><div class="mini-cup"><div class="mini-coffee foam"></div></div><span class="visual-word">CAPPUCCINO</span></div><div class="card-info"><div><small>КОФЕ · МОЛОКО</small><h3>Капучино</h3><p>Эспрессо под густой молочной пеной.</p></div><div class="card-buy"><strong>700 / 800 ₸</strong><button class="add-btn" data-name="Капучино" data-price="700">+</button></div></div></article>
+        <article class="menu-card reveal" data-category="coffee"><div class="drink-visual visual-espresso"><span class="visual-tag">STRONG</span><div class="espresso-cup"><span></span></div><span class="visual-word">ESPRESSO</span></div><div class="card-info"><div><small>КОФЕ · КЛАССИКА</small><h3>Эспрессо</h3><p>Короткий, насыщенный и яркий.</p></div><div class="card-buy"><strong>550 ₸</strong><button class="add-btn" data-name="Эспрессо" data-price="550">+</button></div></div></article>
+        <article class="menu-card reveal" data-category="coffee"><div class="drink-visual visual-raf"><span class="visual-tag">SIGNATURE</span><div class="mini-cup"><div class="mini-coffee raf-coffee"></div></div><span class="visual-word">RAF</span></div><div class="card-info"><div><small>КОФЕ · НЕЖНЫЙ</small><h3>Раф</h3><p>Мягкий сливочный кофейный вкус.</p></div><div class="card-buy"><strong>1 200 ₸</strong><button class="add-btn" data-name="Раф" data-price="1200">+</button></div></div></article>
+        <article class="menu-card reveal" data-category="coffee"><div class="drink-visual visual-flat"><span class="visual-tag">CLASSIC</span><div class="mini-cup"><div class="mini-coffee flat-coffee"></div></div><span class="visual-word">FLAT WHITE</span></div><div class="card-info"><div><small>КОФЕ · МОЛОКО</small><h3>Флэт уайт</h3><p>Выразительный эспрессо и тонкая текстура молока.</p></div><div class="card-buy"><strong>750 ₸</strong><button class="add-btn" data-name="Флэт уайт" data-price="750">+</button></div></div></article>
+        <article class="menu-card reveal" data-category="coffee"><div class="drink-visual visual-iced"><span class="visual-tag">COLD</span><div class="ice-glass"><i></i><i></i><i></i></div><span class="visual-word">ICE LATTE</span></div><div class="card-info"><div><small>КОФЕ · ХОЛОДНЫЙ</small><h3>Айс латте</h3><p>Холодное молоко, эспрессо и лёд.</p></div><div class="card-buy"><strong>900 ₸</strong><button class="add-btn" data-name="Айс латте" data-price="900">+</button></div></div></article>
+        <article class="menu-card reveal" data-category="tea"><div class="drink-visual visual-tea"><span class="visual-tag">WARM UP</span><div class="tea-glass"><i></i></div><span class="visual-word">TEA TIME</span></div><div class="card-info"><div><small>ЧАЙ · АРОМАТНЫЙ</small><h3>Облепиха / имбирь</h3><p>Яркий согревающий чай.</p></div><div class="card-buy"><strong>750 / 1 200 ₸</strong><button class="add-btn" data-name="Чай облепиха / имбирь" data-price="750">+</button></div></div></article>
+        <article class="menu-card reveal" data-category="other"><div class="drink-visual visual-cocoa"><span class="visual-tag">COZY</span><div class="mini-cup cocoa-cup"><div class="mini-coffee cocoa-coffee"></div></div><span class="visual-word">CACAO</span></div><div class="card-info"><div><small>ДРУГОЕ · ШОКОЛАД</small><h3>Какао</h3><p>Тёплый шоколадный комфорт.</p></div><div class="card-buy"><strong>850 ₸</strong><button class="add-btn" data-name="Какао" data-price="850">+</button></div></div></article>
+      </div>
+      <div class="menu-extra reveal"><div><span class="eyebrow"><i></i> MORE TO LOVE</span><h3>И это ещё<br><em>не всё.</em></h3></div><div class="extra-list"><div><span>Американо</span><b>650 / 750 ₸</b></div><div><span>Фильтр</span><b>850 ₸</b></div><div><span>Айс американо</span><b>850 ₸</b></div><div><span>Эспрессо тоник</span><b>1 100 ₸</b></div><div><span>Чёрный / зелёный чай</span><b>400 / 700 ₸</b></div><div><span>Апельсин / мята</span><b>750 / 1 200 ₸</b></div><div><span>Лимонад · Мохито · Айс ти</span><b>950 ₸</b></div><div><span>Смузи</span><b>1 200 ₸</b></div><div><span>Лондон фог</span><b>850 ₸</b></div><div><span>Глинтвейн</span><b>1 500 ₸</b></div><div><span>Добавки: сироп / молоко / лимон / мёд</span><b>100 ₸</b></div><div><span>Vegan milk</span><b>350 ₸</b></div></div></div>
+      <p class="menu-footnote">Цены перенесены с предоставленных фотографий меню. Для позиций с двумя ценами размер/вариант на фото не подписан.</p>
+    </section>
+
+    <section class="story-section section-wrap" id="story"><div class="story-image reveal"><img src="assets/cafe-team.png" alt="Команда HOLDER COFFEE у кофейни"><div class="image-stamp">HOLDER<br><small>coffee people</small></div></div><div class="story-copy reveal"><div class="eyebrow"><i></i> A PLACE TO PAUSE</div><h2>Город не<br>ждёт. А ты<br><em>насладись.</em></h2><p>Иногда для хорошего дня нужно совсем немного: любимый напиток, знакомое место и несколько минут только для себя. HOLDER COFFEE — про такие моменты.</p><a class="text-link" href="https://www.instagram.com/holder_coffee/" target="_blank" rel="noreferrer">Больше в Instagram <span>↗</span></a></div></section>
+
+    <section class="space-section section-wrap" id="space"><div class="section-heading reveal"><div><div class="eyebrow"><i></i> INSIDE HOLDER</div><h2>Здесь хочется<br><em>остаться.</em></h2></div><p>Тёплый свет, детали с характером и кофе, который можно взять с собой.</p></div><div class="photo-grid"><figure class="photo-large reveal"><img src="assets/cafe-front.png" alt="Вход в HOLDER COFFEE"><figcaption>01 / THE PLACE</figcaption></figure><figure class="photo-tall reveal"><img src="assets/interior-art.png" alt="Интерьер кофейни с росписью"><figcaption>02 / THE MOOD</figcaption></figure><figure class="photo-small reveal"><img src="assets/coffee-cup.png" alt="Чашка кофе на столе в HOLDER"><figcaption>03 / THE MOMENT</figcaption></figure></div></section>
+
+    <section class="visit-section section-wrap" id="visit"><div class="visit-panel reveal"><div class="visit-copy"><div class="eyebrow"><i></i> COME SAY HELLO</div><h2>Твой кофе<br><em>уже ждёт.</em></h2><p>Загляни к нам, выбери любимый напиток и забери с собой хорошее настроение.</p><a class="btn btn-light" href="https://www.instagram.com/holder_coffee/" target="_blank" rel="noreferrer">Написать в Instagram <span>↗</span></a></div><div class="visit-image"><img src="assets/holder-takeaway.png" alt="Красный стакан HOLDER COFFEE"><div class="visit-logo">HOLDER<br><small>coffee</small></div></div></div></section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">H</span><span class="brand-name">HOLDER<small>coffee</small></span></a><span>TAKE YOUR MOMENT.</span><a href="https://www.instagram.com/holder_coffee/" target="_blank" rel="noreferrer">@holder_coffee ↗</a><small>© HOLDER COFFEE</small></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Корзина"><div class="drawer-head"><div><small>YOUR ORDER</small><h3>Корзина</h3></div><button id="cartClose" aria-label="Закрыть">×</button></div><div class="cart-items" id="cartItems"><p class="empty-cart">Пока здесь пусто.<br>Выбери что-нибудь вкусное ☕</p></div><div class="drawer-bottom"><div class="total-line"><span>Итого</span><strong id="cartTotal">0 ₸</strong></div><button class="btn btn-primary checkout" id="checkout">Оформить заказ <span>↗</span></button><small>Демо-корзина: заказ отправляется через Instagram, онлайн-оплата не подключена.</small></div></aside>
+  <div class="toast" id="toast">Добавлено в корзину</div>
+  <script src="script.js"></script>
+</body>
+</html>
