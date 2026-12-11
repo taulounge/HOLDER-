@@ -1,0 +1,18 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HOLDER coffee, Алматы</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="#home"><img src="img/logo.jpg" alt="HOLDER coffee"></a><button class="btn dark" id="snd">Звук вкл</button><button class="btn" id="cartBtn">Корзина <b id="count">0</b></button>
+<nav><a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#mood">Атмосфера</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a></nav></header>
+<main>
+<section id="home"><h1>HOLDER<br>COFFEE</h1><p>coffee, food, joy. Алматы, пр. Абая, 21</p><a class="btn" href="#menu">Смотреть меню</a> <a class="btn dark" href="#contacts">Как добраться</a>
+<div class="stage"><div id="giant"></div><canvas class="cup" id="hero" width="600" height="600"></canvas></div>
+<div class="card hero-card"><h3 id="hName"></h3><p id="hDesc"></p><div class="row"><strong id="hPrice"></strong><button class="btn dark" id="hAdd">Заказать</button></div><div id="dots"></div></div></section>
+<section id="menu"><h2>Меню</h2><div class="chips" id="chips"></div><div class="rail" id="rail"></div><div class="arrows"><button class="btn" data-d="-1" aria-label="Назад">‹</button><button class="btn" data-d="1" aria-label="Вперёд">›</button></div>
+<h3>Добавки</h3><div class="rail" id="extras"></div></section>
+<section id="about"><h2>Кофейня на Абая</h2><p class="big">HOLDER открылся в Алматы 15 сентября 2018 года.</p><img class="par" src="img/team.jpg" alt="Команда HOLDER у входа"></section>
+<section id="mood"><h2>Ван Гог на потолке, Климт на стене</h2><img class="par" src="img/interior.jpg" alt="Роспись в интерьере"></section>
+<section id="gallery"><h2>Галерея</h2><div class="grid" id="grid"></div></section>
+<section id="contacts"><h2>Как нас найти</h2><p class="big">пр. Абая, 21, Алматы<br>Ежедневно 09:00–22:00</p><iframe title="Карта" loading="lazy" src="https://maps.google.com/maps?q=Holder%20Coffee%2C%20Abay%2021%2C%20Almaty&output=embed"></iframe>
+<a class="btn" target="_blank" rel="noopener" href="https://instagram.com/holder_coffee">Instagram</a></section></main>
+<aside id="cart" inert><div class="row"><h3>Корзина</h3><button class="btn dark" id="close">Закрыть</button></div><div id="items"></div><h3 id="total"></h3><button class="btn dark" id="copy">Скопировать заказ</button></aside>
+<dialog id="box"><img alt="Фото HOLDER"><div class="row"><button class="btn" id="prev">‹</button><button class="btn" id="shut">Закрыть</button><button class="btn" id="next">›</button></div></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="logo.js"></script><script src="app.js"></script></body></html>
